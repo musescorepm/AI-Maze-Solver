@@ -24,10 +24,21 @@ public class ai {
                         int checkX = pos.x + 10;
                         int checkY = pos.y + 10;
                         
-                        if (dir == 1) checkX = pos.x + 21;
-                        if (dir == 2) checkX = pos.x - 1;
-                        if (dir == 3) checkY = pos.y + 21;
-                        if (dir == 4) checkY = pos.y - 1;
+                        if (dir == 1) {
+                            checkX = pos.x + 21;
+                        }
+
+                        if (dir == 2) {
+                            checkX = pos.x - 1;
+                        }
+
+                        if (dir == 3) {
+                            checkY = pos.y + 21;
+                        }
+
+                        if (dir == 4) {
+                            checkY = pos.y - 1;
+                        }
 
                         Color color = robot.getPixelColor(checkX, checkY);
 
